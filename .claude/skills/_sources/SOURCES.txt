@@ -1,3 +1,4 @@
 webapp-testing, canvas-design: https://github.com/anthropics/skills (see each LICENSE.txt)
 threejs-*: https://github.com/CloudAI-X/threejs-skills (MIT, see threejs-skills.LICENSE)
 Listed in https://github.com/VoltAgent/awesome-agent-skills; reviewed before install, not audited.
+archify, archify-pr: https://github.com/tt-a1i/archify v3.3.5 (copied from repo; update check disabled via env)
