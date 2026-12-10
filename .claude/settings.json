@@ -1,13 +1,26 @@
 {
+  "enabledPlugins": {
+    "gamedev@awesome-gamedev-agent-skills": true,
+    "engineering-skills@claude-code-skills": true,
+    "product-skills@claude-code-skills": true,
+    "pm-skills@claude-code-skills": true,
+    "c-level-skills@claude-code-skills": true,
+    "business-growth-skills@claude-code-skills": true,
+    "grill-me@claude-code-skills": true,
+    "pw@claude-code-skills": true
+  },
   "extraKnownMarketplaces": {
     "awesome-gamedev-agent-skills": {
       "source": {
         "source": "github",
         "repo": "gamedev-skills/awesome-gamedev-agent-skills"
       }
+    },
+    "claude-code-skills": {
+      "source": {
+        "source": "github",
+        "repo": "alirezarezvani/claude-skills"
+      }
     }
-  },
-  "enabledPlugins": {
-    "gamedev@awesome-gamedev-agent-skills": true
   }
 }
