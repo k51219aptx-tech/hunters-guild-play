@@ -1,0 +1,117 @@
+{
+ "version": 1,
+ "rows": 1,
+ "cols": 2,
+ "frameW": 380,
+ "frameH": 408,
+ "anchor": [
+  164.08,
+  401.0
+ ],
+ "bodyPx": 394.5,
+ "facing": "right",
+ "strikeFrame": 1,
+ "markers": {
+  "cast": 1,
+  "windup": 0,
+  "impact": 1,
+  "end": 1
+ },
+ "frames": [
+  {
+   "file": "frame_00.png",
+   "ms": 200,
+   "drift": [
+    -0.0,
+    0.25
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_01.png",
+   "ms": 200,
+   "drift": [
+    -0.0,
+    0.75
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  }
+ ],
+ "emit": [
+  [
+   4,
+   286
+  ],
+  [
+   54,
+   246
+  ],
+  [
+   45,
+   204
+  ],
+  [
+   102,
+   203
+  ],
+  [
+   238,
+   176
+  ],
+  [
+   283,
+   183
+  ],
+  [
+   295,
+   255
+  ],
+  [
+   276,
+   290
+  ],
+  [
+   320,
+   324
+  ],
+  [
+   277,
+   337
+  ],
+  [
+   230,
+   373
+  ],
+  [
+   166,
+   382
+  ],
+  [
+   94,
+   374
+  ],
+  [
+   71,
+   331
+  ],
+  [
+   42,
+   307
+  ],
+  [
+   4,
+   287
+  ]
+ ],
+ "source": "still-5.webp, still-6.webp"
+}

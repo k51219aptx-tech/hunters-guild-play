@@ -1,0 +1,315 @@
+{
+ "version": 1,
+ "rows": 1,
+ "cols": 16,
+ "frameW": 606,
+ "frameH": 276,
+ "anchor": [
+  196.25,
+  270.0
+ ],
+ "bodyPx": 300.32,
+ "facing": "right",
+ "strikeFrame": 10,
+ "markers": {
+  "windup": 4,
+  "swirl": 8,
+  "summon": 9,
+  "impact": 10,
+  "dissipate": 12,
+  "end": 15
+ },
+ "frames": [
+  {
+   "file": "frame_00.png",
+   "ms": 90,
+   "drift": [
+    -0.0,
+    1.5
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_01.png",
+   "ms": 90,
+   "drift": [
+    -1.5,
+    0.5
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_02.png",
+   "ms": 90,
+   "drift": [
+    -3.0,
+    2.5
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_03.png",
+   "ms": 90,
+   "drift": [
+    -3.0,
+    4.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_04.png",
+   "ms": 80,
+   "drift": [
+    -0.0,
+    -0.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_05.png",
+   "ms": 80,
+   "drift": [
+    -3.0,
+    1.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_06.png",
+   "ms": 80,
+   "drift": [
+    -7.5,
+    2.5
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_07.png",
+   "ms": 80,
+   "drift": [
+    -43.5,
+    2.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_08.png",
+   "ms": 70,
+   "drift": [
+    -67.5,
+    1.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_09.png",
+   "ms": 70,
+   "drift": [
+    -66.0,
+    -1.5
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 2
+   }
+  },
+  {
+   "file": "frame_10.png",
+   "ms": 150,
+   "drift": [
+    -76.5,
+    -1.5
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_11.png",
+   "ms": 110,
+   "drift": [
+    -67.5,
+    -0.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 1
+   }
+  },
+  {
+   "file": "frame_12.png",
+   "ms": 100,
+   "drift": [
+    -91.5,
+    -4.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 4
+   }
+  },
+  {
+   "file": "frame_13.png",
+   "ms": 100,
+   "drift": [
+    -79.5,
+    -2.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 6
+   }
+  },
+  {
+   "file": "frame_14.png",
+   "ms": 110,
+   "drift": [
+    -63.0,
+    -0.0
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  },
+  {
+   "file": "frame_15.png",
+   "ms": 130,
+   "drift": [
+    -39.0,
+    2.5
+   ],
+   "snapped": true,
+   "dropped": {
+    "shadow": 0,
+    "border": 0,
+    "speck": 0
+   }
+  }
+ ],
+ "emit": [
+  [
+   25,
+   189
+  ],
+  [
+   105,
+   179
+  ],
+  [
+   90,
+   138
+  ],
+  [
+   270,
+   114
+  ],
+  [
+   313,
+   136
+  ],
+  [
+   380,
+   121
+  ],
+  [
+   368,
+   137
+  ],
+  [
+   433,
+   143
+  ],
+  [
+   316,
+   186
+  ],
+  [
+   294,
+   220
+  ],
+  [
+   300,
+   258
+  ],
+  [
+   241,
+   263
+  ],
+  [
+   153,
+   264
+  ],
+  [
+   93,
+   267
+  ],
+  [
+   88,
+   212
+  ],
+  [
+   25,
+   190
+  ]
+ ],
+ "source": "ult-purple.gif"
+}

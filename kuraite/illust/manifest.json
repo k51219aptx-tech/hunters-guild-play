@@ -3,9 +3,35 @@
   "note": "外部生成イラストの登録（docs/v2/ASSET_REQUESTS.md）。parts: パーツ差し替え（空なら全パーツがコード描画）。sheets: コマ画像（scripts/sheet_slice.py が登録。idle=立ち絵、ult=大技のシート、useStill=false で立ち絵を使わずコード描画）。",
   "parts": {},
   "sheets": {
-    "underworld_judge_enemy": {
+    "underworld_judge_follower": {
       "idle": "sheets/judge-idle/meta.json",
-      "useStill": true
+      "useStill": true,
+      "ult": "sheets/judge-ult/meta.json"
+    },
+    "underworld_judge_enemy": {
+      "idle": "sheets/judge-red-idle/meta.json",
+      "useStill": true,
+      "ult": "sheets/judge-ult-red/meta.json"
+    },
+    "elephant_general_enemy": {
+      "idle": "sheets/elephant-attack/meta.json",
+      "useStill": true,
+      "attack": "sheets/elephant-attack/meta.json"
+    },
+    "elephant_general_follower": {
+      "idle": "sheets/elephant-attack/meta.json",
+      "useStill": true,
+      "attack": "sheets/elephant-attack/meta.json"
+    },
+    "sun_falcon_priest_enemy": {
+      "idle": "sheets/falcon-pose/meta.json",
+      "useStill": true,
+      "cast": "sheets/falcon-pose/meta.json"
+    },
+    "sun_falcon_priest_follower": {
+      "idle": "sheets/falcon-pose/meta.json",
+      "useStill": true,
+      "cast": "sheets/falcon-pose/meta.json"
     }
   }
 }
